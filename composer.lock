@@ -584,39 +584,49 @@
         },
         {
             "name": "genealabs/laravel-model-caching",
-            "version": "13.0.2",
+            "version": "13.2.2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/mikebronner/laravel-model-caching.git",
-                "reference": "228f53c23363f37922de97fdb9b933e633a0a12b"
+                "url": "https://github.com/mike-bronner/laravel-model-caching.git",
+                "reference": "84d5b2e7ddb4e277672189bd122cf7c5c1175fe4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mikebronner/laravel-model-caching/zipball/228f53c23363f37922de97fdb9b933e633a0a12b",
-                "reference": "228f53c23363f37922de97fdb9b933e633a0a12b",
+                "url": "https://api.github.com/repos/mike-bronner/laravel-model-caching/zipball/84d5b2e7ddb4e277672189bd122cf7c5c1175fe4",
+                "reference": "84d5b2e7ddb4e277672189bd122cf7c5c1175fe4",
                 "shasum": ""
             },
             "require": {
-                "illuminate/cache": "^11.0|^12.0|^13.0",
-                "illuminate/config": "^11.0|^12.0|^13.0",
-                "illuminate/console": "^11.0|^12.0|^13.0",
-                "illuminate/container": "^11.0|^12.0|^13.0",
-                "illuminate/database": "^11.0|^12.0|^13.0",
-                "illuminate/http": "^11.0|^12.0|^13.0",
-                "illuminate/support": "^11.0|^12.0|^13.0",
-                "mikebronner/laravel-pivot-events": "*",
-                "php": ">=8.2"
+                "illuminate/cache": "^12.0|^13.0",
+                "illuminate/config": "^12.0|^13.0",
+                "illuminate/console": "^12.0|^13.0",
+                "illuminate/container": "^12.0|^13.0",
+                "illuminate/database": "^12.0|^13.0",
+                "illuminate/http": "^12.0|^13.0",
+                "illuminate/support": "^12.0|^13.0",
+                "mikebronner/laravel-pivot-events": "^13.1",
+                "php": ">=8.3"
+            },
+            "replace": {
+                "mikebronner/laravel-model-caching": "self.version"
             },
             "require-dev": {
+                "aws/aws-sdk-php": "^3.322.9",
                 "doctrine/dbal": "^3.3|^4.2",
                 "fakerphp/faker": "^1.11",
                 "larastan/larastan": "^2.0|^3.0",
+                "laravel/boost": "^2.0",
                 "laravel/pint": "^1.27",
-                "orchestra/testbench": "^9.0|^10.0|^11.0",
-                "phpunit/phpunit": "^10.5|^11.5.3|^12.5.12",
-                "slevomat/coding-standard": "^7.0|^8.14",
-                "squizlabs/php_codesniffer": "^3.6|^4.0",
+                "mike-bronner/clean-code": "^0.2",
+                "mike-bronner/laravel-development-settings": "^0.6",
+                "orchestra/testbench": "^10.0|^11.0",
+                "pestphp/pest": "^4.0|^5.0",
+                "pestphp/pest-plugin-laravel": "^4.0|^5.0",
+                "predis/predis": "^2.0|^3.0",
                 "symfony/thanks": "^1.2"
+            },
+            "suggest": {
+                "aws/aws-sdk-php": "Required for DynamoDB cache store support (^3.322)"
             },
             "type": "library",
             "extra": {
@@ -643,10 +653,11 @@
             ],
             "description": "Automatic caching for Eloquent models.",
             "support": {
-                "issues": "https://github.com/mikebronner/laravel-model-caching/issues",
-                "source": "https://github.com/mikebronner/laravel-model-caching/tree/13.0.2"
+                "issues": "https://github.com/mike-bronner/laravel-model-caching/issues",
+                "source": "https://github.com/mike-bronner/laravel-model-caching/tree/13.2.2"
             },
-            "time": "2026-03-02T15:50:14+00:00"
+            "abandoned": "mike-bronner/laravel-model-caching",
+            "time": "2026-10-30T20:33:44+00:00"
         },
         {
             "name": "graham-campbell/result-type",
