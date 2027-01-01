@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: shivammathur/setup-php@8caa14ce02b2d34d99ef1f2b2e75487c10ba1b69
+    - uses: shivammathur/setup-php@139ba38ce618c2fcadb5d47ff23e501cff98ed19
       with:
         php-version: '8.4'
     - uses: actions/checkout@v7
